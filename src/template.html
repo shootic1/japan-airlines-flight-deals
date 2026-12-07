@@ -31,7 +31,7 @@
 <section class="hero">
 <div class="wrap hero-in">
 <div class="hero-copy">
-<h1 class="dsp" style="margin: 0; color: #FFFFFF"><span style="display: block; font-size: clamp(46px, 5.2vw, 70px); line-height: 1; letter-spacing: -0.035em; font-weight: 800">{{ brand }}</span><span style="display: block; margin-top: 10px; font-size: clamp(24px, 2.5vw, 33px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; color: #D5DEF2">Independent flight booking</span></h1>
+<h1 class="dsp" style="margin: 0; max-width: 640px; font-size: clamp(40px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -0.035em; font-weight: 800; color: #FFFFFF">Independent flight booking</h1>
 <sc-if value="{{ hasDeals }}" hint-placeholder-val="{{ true }}"><p style="margin: 22px 0 0; max-width: 560px; font-size: 20px; line-height: 1.4; font-weight: 600; color: #FFFFFF">{{ airline }} flights from {{ lowFare }} {{ routesText }}</p></sc-if>
 <sc-if value="{{ noDeals }}" hint-placeholder-val="{{ false }}"><p style="margin: 22px 0 0; max-width: 560px; font-size: 20px; line-height: 1.4; font-weight: 600; color: #FFFFFF">{{ airline }} flights {{ areaText }}</p></sc-if>
 <p style="margin: 10px 0 0; max-width: 560px; font-size: 17px; line-height: 1.55; color: #D5DEF2">Talk to a {{ brand }} travel expert or search online. We book your trip and email your e-ticket.</p>
