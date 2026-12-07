@@ -1,0 +1,95 @@
+{
+  "brand": "Flight Finder",
+  "legalName": "Aerodrome Flyers Technology LTD",
+  "phone": "(888) 910-0597",
+  "callHours": "",
+  "supportEmail": "",
+  "accentColor": "#DDBB6B",
+  "theme": "royal",
+  "resultsSite": "https://www.cheapticketsdeal.com",
+  "privacyUrl": "https://www.cheapticketsdeal.com/privacy-policy",
+  "termsUrl": "https://www.cheapticketsdeal.com/terms-and-conditions",
+  "hideFromSearchEngines": true,
+  "airline": {
+    "name": "Japan Airlines",
+    "shortName": "JAL",
+    "website": "jal.co.jp",
+    "loyaltyProgram": "JAL Mileage Bank",
+    "legalName": "Japan Airlines Co., Ltd.",
+    "routesText": "on routes between the U.S. and Japan",
+    "areaText": "between the U.S. and Japan"
+  },
+  "popularAirports": [
+    "LAX",
+    "HND",
+    "SFO",
+    "NRT",
+    "JFK",
+    "KIX",
+    "SEA",
+    "HNL"
+  ],
+  "destinations": [
+    {
+      "code": "HND",
+      "city": "Tokyo",
+      "text": "Haneda Airport, a short train ride from central Tokyo.",
+      "image": "dest-tokyo.jpg"
+    },
+    {
+      "code": "KIX",
+      "city": "Osaka",
+      "text": "Kansai International, on an island in Osaka Bay, with trains to Osaka and Kyoto.",
+      "image": "dest-osaka.jpg"
+    },
+    {
+      "code": "CTS",
+      "city": "Sapporo",
+      "text": "New Chitose Airport, the main airport for Hokkaido and its ski resorts.",
+      "image": "dest-sapporo.jpg"
+    },
+    {
+      "code": "OKA",
+      "city": "Okinawa",
+      "text": "Naha Airport, the gateway to Okinawa's islands and beaches.",
+      "image": "dest-okinawa.jpg"
+    }
+  ],
+  "deals": {
+    "found": "2026-12-06",
+    "depart": "2027-01-19",
+    "return": "2027-01-26",
+    "fares": [
+      {
+        "from": "HNL",
+        "to": "HND",
+        "price": 1019
+      },
+      {
+        "from": "BOS",
+        "to": "NRT",
+        "price": 1086
+      },
+      {
+        "from": "SEA",
+        "to": "NRT",
+        "price": 1186
+      },
+      {
+        "from": "LAX",
+        "to": "HND",
+        "price": 1249
+      },
+      {
+        "from": "SFO",
+        "to": "NRT",
+        "price": 1454
+      },
+      {
+        "from": "JFK",
+        "to": "HND",
+        "price": 1673
+      }
+    ]
+  }
+}
